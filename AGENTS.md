@@ -32,7 +32,7 @@ export default defineAddon({
   the manifest also loads on an older AYON; contributions to slots that AYON doesn't have are
   skipped with a console warning, the rest works.
 - The manifest is exposed as `./manifest` in `frontend/vite.config.ts` and listed as `"manifest"`
-  in `frontend_modules` in `server/__init__.py`. The remote name (`production`) must match in both.
+  in `frontend_modules` in `server/addon.py`. The remote name (`production`) must match in both.
 - Ids: a letter, then letters, digits and `_`. Unique within their slot.
 
 The slots, their description fields and what their code gets are typed in `SlotMap`
