@@ -1,13 +1,5 @@
-from ayon_server.addons import BaseServerAddon
+from .addon import AddonFullTemplate
 
-from typing import Any
-
-class AddonFullTemplate(BaseServerAddon):
-    settings_model = None
-    addon_type = "server"
-    frontend_modules = {
-        "production": [
-            # contributions to slots (frontend/src/manifest.ts)
-            "manifest",
-        ],
-    }
+__all__ = (
+    "AddonFullTemplate",
+)

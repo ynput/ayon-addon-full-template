@@ -145,10 +145,10 @@ plugins: [react(), ayonAddon({ name: "production" })],
 
 ### 2. Server Addon Declaration
 
-In [server/**init**.py](server/__init__.py), you must tell the AYON server about your frontend modules so it knows to request them from the browser.
+In [server/addon.py](server/addon.py), you must tell the AYON server about your frontend modules so it knows to request them from the browser.
 
 ```python
-# server/__init__.py
+# server/addon.py
 frontend_modules = {"production": ["manifest"]}
 ```
 
