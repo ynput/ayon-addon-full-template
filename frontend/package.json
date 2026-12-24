@@ -61,7 +61,7 @@
     "typescript": "~5.9.3",
     "typescript-eslint": "^8.46.4",
     "use-query-params": "^2.2.2",
-    "vite": "^7.2.4"
+    "vite": "^7.3.8"
   },
   "graphql": {
     "schema": "./gen/graphql.schema.json",
